@@ -227,7 +227,4 @@ thing to parse.
 
 Built by **Jana Kim**.
 
-Developed together with **Claude** (Anthropic) as a pair-programming partner:
-architecture and design decisions were discussed and reviewed jointly, and the
-implementation was written stage by stage — each stage a single commit with its
-own tests.
+Built with the help of **Claude** (Anthropic).
